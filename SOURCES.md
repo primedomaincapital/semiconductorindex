@@ -26,3 +26,5 @@ https://www.pexels.com/video/10288594/ (semiconductor / chip manufacturing).
 Swapped under the portfolio-wide image audit. Every pick personally verified by Q before swap; Pexels License (free for commercial use). Full provenance: ~/workspace/site-deploy/image-replace/ (batch/round manifests + verification-log.md). Originals backed up in pages-backup-20261020-images/.
 - images/chip.jpg — Pexels (ID in image-replace manifests)
 - images/circuit.jpg — Pexels 3665442, Jeremy Waterhouse
+
+- macro.jpg — Pexels photo 3665444 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
